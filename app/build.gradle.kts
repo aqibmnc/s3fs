@@ -78,7 +78,7 @@ dependencies {
     implementation(libs.androidx.material3.window.size)
     implementation(libs.androidx.material3.adaptive)
     implementation(libs.androidx.material.icons.extended)
-    implementation(libs.androidx.navigation.compose)
+    //implementation(libs.androidx.navigation.compose)
 
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.serialization.json)
