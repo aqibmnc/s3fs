@@ -53,7 +53,7 @@ class NetworkMonitor(context: Context) {
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && tm != null) {
             runCatching {
-                tm.registerTelephonyCallback(
+                tm?.registerTelephonyCallback(
                     cm.javaClass.classLoader?.let { java.util.concurrent.Executors.newSingleThreadExecutor() }
                         ?: java.util.concurrent.Executors.newSingleThreadExecutor(),
                     object : TelephonyCallback(), TelephonyCallback.DisplayInfoListener {
